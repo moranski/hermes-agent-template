@@ -1,5 +1,5 @@
 # Keep the image literal so Dependabot can discover and update its version.
-FROM nousresearch/hermes-agent:v0.22.7
+FROM nousresearch/hermes-agent:v1.0.8
 
 USER root
 
